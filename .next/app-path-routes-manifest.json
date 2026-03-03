@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/customer-management/page": "/customer-management",
+  "/budget-management/page": "/budget-management",
+  "/dashboard/page": "/dashboard",
+  "/distribution/page": "/distribution",
+  "/page": "/",
+  "/messages/page": "/messages",
+  "/products/page": "/products",
+  "/reports/page": "/reports",
+  "/user-management/page": "/user-management",
+  "/performance-analysis/page": "/performance-analysis",
+  "/transaction/page": "/transaction",
+  "/refund-request/page": "/refund-request"
+}

@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/customer-management/page": "app/customer-management/page.js",
+  "/budget-management/page": "app/budget-management/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/distribution/page": "app/distribution/page.js",
+  "/page": "app/page.js",
+  "/messages/page": "app/messages/page.js",
+  "/products/page": "app/products/page.js",
+  "/reports/page": "app/reports/page.js",
+  "/user-management/page": "app/user-management/page.js",
+  "/performance-analysis/page": "app/performance-analysis/page.js",
+  "/transaction/page": "app/transaction/page.js",
+  "/refund-request/page": "app/refund-request/page.js"
+}
